@@ -13,7 +13,7 @@
 
 I build event-driven backend systems in Java and Spring Boot. At [Maids.cc](https://www.maids.cc) I'm the technical owner of **ChatCC**, the real-time platform that carries **47,000+ conversations and 186,000+ messages a day** across WhatsApp, Telegram and Twilio. I built it largely from scratch, became team lead six months in, and now lead 4 developers and 3 QA engineers while still writing production code every day.
 
-Based in Damascus, open to relocation.
+Open to relocation.
 
 > **The interactive version of all this is on my portfolio:** a live routing diagram, a replay of the race condition below, and a step-through of one message's path through ChatCC.
 > **[kareemalmosafii.github.io](https://kareemalmosafii.github.io)**
