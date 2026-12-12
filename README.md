@@ -104,11 +104,11 @@ Most of my production work lives in private company repositories. These are olde
 
 | Project | What it is | Built with |
 |:--|:--|:--|
-| [Spring Boot base project](https://github.com/KAREEMALMOSAFII/SpringBoot-Base-Project) | A starting point for secure services: JWT auth, Redis caching, rate-limited login, PayPal, email verification | Spring Boot · Redis · PayPal |
-| [Library management system](https://github.com/KAREEMALMOSAFII/Library_Managment_System) | Books, patrons and borrowing, with JWT, caching and AOP performance logging | Spring Boot · PostgreSQL · Docker |
-| [Schoolsera](https://github.com/KAREEMALMOSAFII/SCHOOLSERA) | Online-school backend: courses, lectures, video resources and PayPal checkout | Spring Boot · Maven |
-| [Ludo with search algorithms](https://github.com/KAREEMALMOSAFII/Ludo-Intelligence-Search-Algorithms) | Ludo with computer players that choose moves by search | Java |
-| [Al-Aqsa Mosque in OpenGL](https://github.com/KAREEMALMOSAFII/al-aqsa-mosque-project-open-gl-legacy) | An explorable 3D model with textures, skybox, camera and sound | C++ · OpenGL |
+| [Spring Boot base project](https://github.com/KAREEMALMOSAFII/SpringBoot-Base-Project) | A starting point for services: JWT security, Redis caching, PayPal, email verification, Docker Compose setup | Spring Boot · Redis · PayPal |
+| [Library management system](https://github.com/KAREEMALMOSAFII/Library_Managment_System) | REST API for books, patrons and borrowing: JWT, Redis caching, AOP logging, unit tests | Spring Boot · PostgreSQL · Docker |
+| [Schoolsera](https://github.com/KAREEMALMOSAFII/SCHOOLSERA) | Online-courses backend: courses, lectures, video streaming, PayPal sandbox checkout | Spring Boot · Maven |
+| [Ludo with search algorithms](https://github.com/KAREEMALMOSAFII/Ludo-Intelligence-Search-Algorithms) | Console Ludo engine in Java; ExpectiMinMax computer players sketched, work in progress | Java |
+| [Al-Aqsa Mosque in OpenGL](https://github.com/KAREEMALMOSAFII/al-aqsa-mosque-project-open-gl-legacy) | Walkable 3D model with collision, skyboxes, 3DS models, textures and sound | C++ · OpenGL |
 
 ## Recognition
 
