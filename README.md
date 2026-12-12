@@ -104,10 +104,10 @@ Most of my production work lives in private company repositories. These are olde
 
 | Project | What it is | Built with |
 |:--|:--|:--|
-| [Spring Boot base project](https://github.com/KAREEMALMOSAFII/SpringBoot-Base-Project) | A starting point for services: JWT security, Redis caching, PayPal, email verification, Docker Compose setup | Spring Boot · Redis · PayPal |
-| [Library management system](https://github.com/KAREEMALMOSAFII/Library_Managment_System) | REST API for books, patrons and borrowing: JWT, Redis caching, AOP logging, unit tests | Spring Boot · PostgreSQL · Docker |
-| [Schoolsera](https://github.com/KAREEMALMOSAFII/SCHOOLSERA) | Online-courses backend: courses, lectures, video streaming, PayPal sandbox checkout | Spring Boot · Maven |
-| [Ludo with search algorithms](https://github.com/KAREEMALMOSAFII/Ludo-Intelligence-Search-Algorithms) | Console Ludo engine in Java; ExpectiMinMax computer players sketched, work in progress | Java |
+| [Spring Boot base project](https://github.com/KAREEMALMOSAFII/springboot-base-project) | A starting point for services: JWT security, Redis caching, PayPal, email verification, Docker Compose setup | Spring Boot · Redis · PayPal |
+| [Library management system](https://github.com/KAREEMALMOSAFII/library-management-system) | REST API for books, patrons and borrowing: JWT, Redis caching, AOP logging, unit tests | Spring Boot · PostgreSQL · Docker |
+| [Schoolsera](https://github.com/KAREEMALMOSAFII/schoolsera) | Online-courses backend: courses, lectures, video streaming, PayPal sandbox checkout | Spring Boot · Maven |
+| [Ludo with search algorithms](https://github.com/KAREEMALMOSAFII/ludo-intelligence-search-algorithms) | Console Ludo engine in Java; ExpectiMinMax computer players sketched, work in progress | Java |
 | [Al-Aqsa Mosque in OpenGL](https://github.com/KAREEMALMOSAFII/al-aqsa-mosque-project-open-gl-legacy) | Walkable 3D model with collision, skyboxes, 3DS models, textures and sound | C++ · OpenGL |
 
 ## Recognition
