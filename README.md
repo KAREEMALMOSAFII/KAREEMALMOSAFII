@@ -104,6 +104,7 @@ Most of my production work lives in private company repositories. These are olde
 
 | Project | What it is | Built with |
 |:--|:--|:--|
+| [Webhook status gateway](https://github.com/KAREEMALMOSAFII/webhook-status-gateway) | Spring Boot service for provider status callbacks: signature check, idempotency, ordered updates, transactional outbox, Prometheus metrics | Java, Spring Boot, PostgreSQL |
 | [Message status ordering](https://github.com/KAREEMALMOSAFII/message-status-ordering) | Out-of-order delivery-status callbacks handled with monotonic ranks and optimistic locking; tests and CI | Java |
 | [Spring Boot base project](https://github.com/KAREEMALMOSAFII/springboot-base-project) | A starting point for services: JWT security, Redis caching, PayPal, email verification, Docker Compose setup | Spring Boot · Redis · PayPal |
 | [Library management system](https://github.com/KAREEMALMOSAFII/library-management-system) | REST API for books, patrons and borrowing: JWT, Redis caching, AOP logging, unit tests | Spring Boot · PostgreSQL · Docker |
